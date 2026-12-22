@@ -81,7 +81,7 @@ export function initCustomCursor() {
 
 	// Плавное следование PNG за курсором
 	const animateImage = () => {
-		const speed = 0.32;
+		const speed = 0.15;
 
 		imageX += (mouseX - imageX) * speed;
 		imageY += (mouseY - imageY) * speed;
@@ -133,7 +133,7 @@ export function initCustomCursor() {
 
 		hotspot.addEventListener('mouseenter', () => {
 			isHotspot = true;
-			cursor.style.opacity = '0';
+			// cursor.style.opacity = '0';
 
 			cursor.classList.add('hover-hotspot');
 			cursorImage.classList.add('visible');
@@ -148,7 +148,7 @@ export function initCustomCursor() {
 		hotspot.addEventListener('mouseleave', () => {
 			isHotspot = false;
 
-			cursor.style.opacity = '1';
+			// cursor.style.opacity = '1';
 			cursor.classList.remove('hover-hotspot');
 			cursorImage.classList.remove('visible');
 
