@@ -19,63 +19,38 @@
     width: 50%;
     height: 50%;
     cursor: pointer;
-    border-radius: 20px;
+    text-decoration: none;
+        z-index: 2;
 }
 
 .hotspot-1 {
-    width: 32%;
-    height: 22%;
+    width: 34%;
+    height: 24%;
     top: 32%;
     left: 12.2%;
+    // background-color: red;
 }
 
 .hotspot-2 {
     width: 32%;
-    height: 22%;
+    height: 23%;
     top: 31.6%;
     left: 46%;
+    // background-color: red;
 }
 
 .hotspot-3 {
-    width: 32%;
-    height: 22%;
+    width: 35%;
+    height: 26%;
     bottom: 18%;
     left: 10%;
+    // background-color: red;
 }
 
 .hotspot-4 {
     width: 32%;
-    height: 22%;
+    height: 28%;
     bottom: 18%;
     left: 45%;
+    // background-color: red;
 }
-
-.interactive-link {
-    position: absolute;
-    top: 60%;
-    left: 30%;
-    width: 160px;
-    height: 44px;
-    background-image: url('/src/img/case/interactiveLink.png');
-    background-size: cover;
-    background-position: center;
-    opacity: 0;
-    visibility: hidden;
-    transition: opacity 0.3s, visibility 0.3s;
-    z-index: 999;
-}
-
-.hotspot:hover .interactive-link {
-    opacity: 1;
-    visibility: visible;
-}
-
-@media (max-width: 1024px) {
-    .interactive-link {
-        width: 40%;
-        height: auto;
-        aspect-ratio: 160 / 44;
-    }
-}
-
-// test
